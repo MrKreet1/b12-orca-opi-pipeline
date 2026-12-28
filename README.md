@@ -1,4 +1,12 @@
+<div align="center">
+
 # Расчёт кластера B12 в ORCA через OPI: от r2SCAN-3c до DLPNO-CCSD(T)
+
+![ORCA 6.1.1](https://img.shields.io/badge/ORCA-6.1.1-1f6feb?style=flat-square) ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white) ![OPI](https://img.shields.io/badge/OPI-8250df?style=flat-square) ![r2SCAN-3c](https://img.shields.io/badge/r2SCAN--3c-8250df?style=flat-square) ![DLPNO-CCSD(T)](https://img.shields.io/badge/DLPNO--CCSD%28T%29-8250df?style=flat-square) ![CASSCF / SC-NEVPT2](https://img.shields.io/badge/CASSCF_%2F_SC--NEVPT2-8250df?style=flat-square)
+
+[Результаты](#результаты) · [Что в репозитории](#что-в-репозитории) · [Запуск](#запуск) · [Настройки](#настройки) · [Ограничения](#ограничения)
+
+</div>
 
 Программа на Python для поэтапного расчёта кластера `B12` в ORCA 6.1.1 через ORCA Python Interface (OPI). Стартовые геометрии оптимизируются на `r2SCAN-3c`, низкоэнергетические кандидаты отбираются и уточняются, минимумы проверяются по частотам. Для отобранных структур считается энергия на `PBE0-D4/def2-TZVPP`, `DLPNO-CCSD(T)/def2-TZVPP` и, если нужно, `CASSCF` с `SC-NEVPT2`. Схема продолжает более ранний расчёт для `B6`.
 
